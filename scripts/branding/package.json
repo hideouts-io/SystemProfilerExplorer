@@ -7,7 +7,7 @@
     "render": "node render.ts",
     "check": "tsc --noEmit"
   },
-  "dependencies": { "sharp": "0.35.5" },
+  "dependencies": { "sharp": "0.35.6" },
   "devDependencies": {
     "@types/node": "26.6.4",
     "typescript": "7.0.2"
